@@ -19,9 +19,13 @@ In essence, the prototype that to be created in this project will be a web-based
 So what are the distinguishing features that separate our decision support system from existing solutions and where should we expect technical and scientific contributions to be made?
 
 **1-	Learning Outcomes Assessment:** the proposed web system integrates and compares the state of the art assessment techniques to assess the reliability of assessment results and achieve triangulation (i.e. use of multiple ways of assessment at the same time) of the outcomes.
+
 **2-	Decision Support:** a matrix of strengths and weaknesses clearly mapping the student outcomes and respective courses of an educational program will be produced to inform decision-makers.
+
 **3-	Customisation:** policy and decision-makers will be empowered to insert and modify the learning outcomes of their programs, in Arabic or English.  
+
 **4-	Pro-activeness:** a set of notifications that will be delivered continuously to the decision-makers such as program coordinators on a regular basis (e.g. start of the terms) to notify them of immediate shortcomings in their programs. 
+
 **5-	Monitoring:** graphs will be visualized to depict the development and progress of student outcomes over time (i.e. academic terms and years). The graphs will be interactive in nature implementing drill in and drill out features of student performance and educational gains over a span of time (e.g. progress over a few academic terms or years).  
 
 # Project Objectives and Potential Outputs
